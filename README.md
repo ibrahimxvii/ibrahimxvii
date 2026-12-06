@@ -267,16 +267,16 @@ flowchart LR
 
 <br/><br/>
 
-<img src="https://github-stats-extended.vercel.app/api?username=ibrahimxvii&show_icons=true&include_all_commits=true&hide_border=true&bg_color=05010F&title_color=F97316&text_color=F8FAFC&icon_color=7C3AED&border_radius=12&rank_icon=github&custom_title=Contribution%20Summary&cache_seconds=86400" height="180"/>
-<img src="https://github-readme-streak-stats-eight.vercel.app/?user=ibrahimxvii&hide_border=true&background=05010F&ring=F97316&fire=F97316&currStreakLabel=F97316&sideNums=F8FAFC&sideLabels=F8FAFC&currStreakNum=F8FAFC&dates=7C3AED&stroke=7C3AED&border_radius=12" height="180"/>
+<a href="https://gitshine.com/stats/ibrahimxvii"><img src="https://gitshine.com/card/ibrahimxvii?theme=dracula" height="190" alt="Muhammad Ibrahim GitHub contribution stats"/></a>
+<img src="https://streak-stats.demolab.com?user=ibrahimxvii&theme=dracula&hide_border=true&border_radius=12" height="190" alt="Muhammad Ibrahim GitHub contribution streak"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ibrahimxvii&bg_color=05010F&color=F8FAFC&line=F97316&point=7C3AED&area=true&area_color=7C3AED&hide_border=true&radius=12&custom_title=Commit%20Activity%20%E2%80%94%20Last%2031%20Days" width="96%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ibrahimxvii&bg_color=282A36&color=F8F8F2&line=BD93F9&point=FFB86C&area=true&area_color=44475A&hide_border=true&radius=12&custom_title=Contribution%20Activity%20%E2%80%94%20Last%2031%20Days" width="96%" alt="Muhammad Ibrahim contribution activity graph"/>
 
 <br/><br/>
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ibrahimxvii&layout=donut&langs_count=6&hide_border=true&bg_color=05010F&title_color=F97316&text_color=F8FAFC&border_radius=12&custom_title=Language%20Distribution&cache_seconds=86400" height="220"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ibrahimxvii&layout=donut&langs_count=6&theme=dracula&hide_border=true&border_radius=12&custom_title=Language%20Distribution&cache_seconds=86400" height="220" alt="Muhammad Ibrahim top languages"/>
 
 </div>
 
