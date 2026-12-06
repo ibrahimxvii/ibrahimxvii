@@ -10,7 +10,7 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=ibrahimxvii&label=Profile+Views&color=7C3AED&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=ibrahimxvii&label=Profile+Views&color=BD93F9&style=for-the-badge" />
 
 <br/><br/>
 
@@ -165,13 +165,13 @@ flowchart LR
 
 <sub><code>LANGUAGES</code></sub>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=js,ts,python,dart,html,css" height="48"/>
+<img src="https://skillicons.dev/icons?i=js,ts,python,dart,html,css&theme=dark" height="48"/>
 
 <br/><br/>
 
 <sub><code>DATA & INFRASTRUCTURE</code></sub>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,firebase,docker,aws,cloudflare,git,github,linux" height="48"/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,firebase,docker,aws,cloudflare,git,github,linux&theme=dark" height="48"/>
 
 </div>
 
@@ -272,7 +272,7 @@ flowchart LR
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ibrahimxvii&bg_color=282A36&color=F8F8F2&line=BD93F9&point=FFB86C&area=true&area_color=44475A&hide_border=true&radius=12&custom_title=Contribution%20Activity%20%E2%80%94%20Last%2031%20Days" width="96%" alt="Muhammad Ibrahim contribution activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ibrahimxvii&theme=react-dark&bg_color=282A36&color=F8F8F2&line=BD93F9&point=FFB86C&area=true&area_color=44475A&hide_border=true&radius=12&custom_title=Contribution%20Activity%20%E2%80%94%20Last%2031%20Days" width="96%" alt="Muhammad Ibrahim contribution activity graph"/>
 
 <br/><br/>
 
