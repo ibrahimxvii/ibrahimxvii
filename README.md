@@ -311,15 +311,54 @@ flowchart TD
 
 ## In Progress
 
-```
-[ACTIVE] Multi-agent orchestration with LangGraph
-[ACTIVE] Voice-first AI receptionists for service businesses
-[ACTIVE] Enterprise-scale RAG architecture
-[ACTIVE] Self-correcting agentic workflows
-```
+<div align="center">
 
-> [!TIP]
-> **Currently deepening:** multi-agent evaluation frameworks, long-term agent memory, and high-volume vector DB infrastructure.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01 · Agent Orchestration**
+
+<img src="https://img.shields.io/badge/IN_PROGRESS-282A36?style=flat-square&logo=langchain&logoColor=BD93F9"/>
+
+Multi-agent workflows with LangGraph, including tool routing, state management, and coordinated execution.
+
+</td>
+<td width="50%" valign="top">
+
+**02 · Voice AI Systems**
+
+<img src="https://img.shields.io/badge/IN_PROGRESS-282A36?style=flat-square&logo=elevenlabs&logoColor=BD93F9"/>
+
+Voice-first AI receptionists for service businesses, with call handling, qualification, and human handoff.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**03 · Retrieval Systems**
+
+<img src="https://img.shields.io/badge/IN_PROGRESS-282A36?style=flat-square&logo=pinecone&logoColor=BD93F9"/>
+
+RAG architecture focused on retrieval quality, grounded responses, and scalable knowledge access.
+
+</td>
+<td width="50%" valign="top">
+
+**04 · Agent Reliability**
+
+<img src="https://img.shields.io/badge/IN_PROGRESS-282A36?style=flat-square&logo=githubactions&logoColor=BD93F9"/>
+
+Self-correcting workflows with evaluation, retries, validation, and failure-aware execution.
+
+</td>
+</tr>
+</table>
+
+</div>
+
+> **Currently deepening:** multi-agent evaluation, long-term agent memory, and production-grade retrieval pipelines.
 
 <br/>
 
