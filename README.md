@@ -272,7 +272,7 @@ flowchart LR
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ibrahimxvii&theme=react-dark&bg_color=282A36&color=F8F8F2&line=BD93F9&point=FFB86C&area=true&area_color=44475A&hide_border=true&radius=12&custom_title=Contribution%20Activity%20%E2%80%94%20Last%2031%20Days" width="96%" alt="Muhammad Ibrahim contribution activity graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ibrahimxvii&theme=react-dark&bg_color=282A36&color=F8F8F2&line=BD93F9&point=FFB86C&area=true&area_color=44475A&hide_border=true&radius=12&custom_title=Contribution%20Activity%20%E2%80%94%20Last%2031%20Days" width="96%" alt="Muhammad Ibrahim contribution activity graph"/>
 
 <br/><br/>
 
