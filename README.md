@@ -268,7 +268,7 @@ flowchart LR
 <br/><br/>
 
 <img src="https://github-stats-extended.vercel.app/api?username=ibrahimxvii&show_icons=true&include_all_commits=true&hide_border=true&bg_color=05010F&title_color=F97316&text_color=F8FAFC&icon_color=7C3AED&border_radius=12&rank_icon=github&custom_title=Contribution%20Summary&cache_seconds=86400" height="180"/>
-<img src="https://api.gitlytics.dev/api/cards/contribution-streak/ibrahimxvii.svg?variant=glass&theme=gitlytics-dark&color=F97316&hide_border=true" height="180"/>
+<img src="https://github-readme-streak-stats-eight.vercel.app/?user=ibrahimxvii&hide_border=true&background=05010F&ring=F97316&fire=F97316&currStreakLabel=F97316&sideNums=F8FAFC&sideLabels=F8FAFC&currStreakNum=F8FAFC&dates=7C3AED&stroke=7C3AED&border_radius=12" height="180"/>
 
 <br/><br/>
 
