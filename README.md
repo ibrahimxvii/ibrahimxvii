@@ -74,7 +74,7 @@
 >
 > Builds agents on LangChain, LangGraph, and MCP that plan a sequence of steps, call the right tools, and carry a task through to completion.
 >
-> <img src="https://img.shields.io/badge/LangChain-282A36?style=flat-square&logo=langchain" height="30"/> &nbsp; <img src="https://img.shields.io/badge/LangGraph-282A36?style=flat-square&logo=langchain" height="30"/> &nbsp; <img src="https://img.shields.io/badge/MCP-282A36?style=flat-square&logo=anthropic" height="30"/>
+> <img src="https://img.shields.io/badge/LangChain-282A36?style=flat-square&logo=langchain" height="30"/> &nbsp; <img src="https://img.shields.io/badge/LangGraph-282A36?style=flat-square&logo=langgraph" height="30"/> &nbsp; <img src="https://img.shields.io/badge/MCP-282A36?style=flat-square" height="30"/>
 
 <div align="center"><sub>◆ ◆ ◆</sub></div>
 
@@ -82,7 +82,7 @@
 >
 > Pairs VAPI, Retell AI, and ElevenLabs into phone systems that sound natural on a live call, without a script that breaks the moment someone goes off-topic.
 >
-> <img src="https://img.shields.io/badge/VAPI-282A36?style=flat-square" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Retell_AI-282A36?style=flat-square" height="30"/> &nbsp; <img src="https://img.shields.io/badge/ElevenLabs-282A36?style=flat-square&logo=elevenlabs" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Twilio-282A36?style=flat-square&logo=twilio" height="30"/>
+> <img src="https://dashboard.vapi.ai/tools/images/logo-vapi.svg" height="30" alt="Vapi official logo"/> &nbsp; <img src="https://img.shields.io/badge/Retell_AI-282A36?style=flat-square" height="30"/> &nbsp; <img src="https://img.shields.io/badge/ElevenLabs-282A36?style=flat-square&logo=elevenlabs" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Twilio-282A36?style=flat-square&logo=twilio" height="30"/>
 
 <div align="center"><sub>◆ ◆ ◆</sub></div>
 
@@ -143,7 +143,7 @@ flowchart LR
 
 <sub><code>VOICE & TELEPHONY</code></sub>
 <br/><br/>
-<img src="https://img.shields.io/badge/VAPI-282A36?style=for-the-badge" height="34"/> &nbsp;
+<img src="https://dashboard.vapi.ai/tools/images/logo-vapi.svg" height="34" alt="Vapi official logo"/> &nbsp;
 <img src="https://img.shields.io/badge/Retell_AI-282A36?style=for-the-badge" height="34"/> &nbsp;
 <img src="https://img.shields.io/badge/ElevenLabs-282A36?style=for-the-badge&logo=elevenlabs" height="34"/> &nbsp;
 <img src="https://img.shields.io/badge/Twilio-282A36?style=for-the-badge&logo=twilio" height="34"/>
@@ -189,7 +189,7 @@ flowchart LR
 >
 > A phone line that never goes to voicemail — picks up, has an actual conversation, checks calendar availability, and logs the outcome in the CRM.
 >
-> <img src="https://img.shields.io/badge/VAPI-282A36?style=flat-square" height="26"/> &nbsp; <img src="https://img.shields.io/badge/Retell_AI-282A36?style=flat-square" height="26"/> &nbsp; <img src="https://img.shields.io/badge/ElevenLabs-282A36?style=flat-square&logo=elevenlabs" height="26"/>
+> <img src="https://dashboard.vapi.ai/tools/images/logo-vapi.svg" height="26" alt="Vapi official logo"/> &nbsp; <img src="https://img.shields.io/badge/Retell_AI-282A36?style=flat-square" height="26"/> &nbsp; <img src="https://img.shields.io/badge/ElevenLabs-282A36?style=flat-square&logo=elevenlabs" height="26"/>
 
 <div align="center"><sub>◆ ◆ ◆</sub></div>
 
@@ -245,7 +245,7 @@ flowchart LR
 >
 > Several specialized agents working one job — one plans, one executes, one checks the work — coordinated through LangGraph and MCP.
 >
-> <img src="https://img.shields.io/badge/LangGraph-282A36?style=flat-square&logo=langchain" height="26"/> &nbsp; <img src="https://img.shields.io/badge/MCP-282A36?style=flat-square&logo=anthropic" height="26"/> &nbsp; <img src="https://img.shields.io/badge/n8n-282A36?style=flat-square&logo=n8n" height="26"/>
+> <img src="https://img.shields.io/badge/LangGraph-282A36?style=flat-square&logo=langgraph" height="26"/> &nbsp; <img src="https://img.shields.io/badge/MCP-282A36?style=flat-square" height="26"/> &nbsp; <img src="https://img.shields.io/badge/n8n-282A36?style=flat-square&logo=n8n" height="26"/>
 
 <br/>
 
@@ -319,7 +319,7 @@ flowchart TD
 
 **01 · Agent Orchestration**
 
-<img src="https://img.shields.io/badge/IN_PROGRESS-282A36?style=flat-square&logo=langchain"/>
+<img src="https://img.shields.io/badge/IN_PROGRESS-282A36?style=flat-square&logo=langgraph"/>
 
 Multi-agent workflows with LangGraph, including tool routing, state management, and coordinated execution.
 
