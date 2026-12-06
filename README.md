@@ -4,9 +4,9 @@
 
 <br/><br/>
 
-<a href="mailto:ibrahimkhan153716@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-282A36?style=for-the-badge&logo=gmail&logoColor=BD93F9" /></a>
-<a href="https://www.linkedin.com/in/ibrahimxvii/"><img src="https://img.shields.io/badge/LinkedIn-Connect-282A36?style=for-the-badge&logo=linkedin&logoColor=BD93F9" /></a>
-<a href="https://github.com/ibrahimxvii"><img src="https://img.shields.io/badge/GitHub-ibrahimxvii-282A36?style=for-the-badge&logo=github&logoColor=BD93F9" /></a>
+<a href="mailto:ibrahimkhan153716@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-282A36?style=for-the-badge&logo=gmail" /></a>
+<a href="https://www.linkedin.com/in/ibrahimxvii/"><img src="https://img.shields.io/badge/LinkedIn-Connect-282A36?style=for-the-badge&logo=linkedin" /></a>
+<a href="https://github.com/ibrahimxvii"><img src="https://img.shields.io/badge/GitHub-ibrahimxvii-282A36?style=for-the-badge&logo=github" /></a>
 
 <br/><br/>
 
@@ -66,7 +66,7 @@
 >
 > Turns repetitive operational tasks — data entry, follow-ups, status updates — into background processes built on n8n, Make.com, and Zapier.
 >
-> <img src="https://img.shields.io/badge/n8n-282A36?style=flat-square&logo=n8n&logoColor=BD93F9" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Make.com-282A36?style=flat-square&logoColor=BD93F9" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Zapier-282A36?style=flat-square&logo=zapier&logoColor=BD93F9" height="30"/>
+> <img src="https://img.shields.io/badge/n8n-282A36?style=flat-square&logo=n8n" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Make.com-282A36?style=flat-square" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Zapier-282A36?style=flat-square&logo=zapier" height="30"/>
 
 <div align="center"><sub>◆ ◆ ◆</sub></div>
 
@@ -74,7 +74,7 @@
 >
 > Builds agents on LangChain, LangGraph, and MCP that plan a sequence of steps, call the right tools, and carry a task through to completion.
 >
-> <img src="https://img.shields.io/badge/LangChain-282A36?style=flat-square&logo=langchain&logoColor=BD93F9" height="30"/> &nbsp; <img src="https://img.shields.io/badge/LangGraph-282A36?style=flat-square&logo=langchain&logoColor=BD93F9" height="30"/> &nbsp; <img src="https://img.shields.io/badge/MCP-282A36?style=flat-square&logo=anthropic&logoColor=BD93F9" height="30"/>
+> <img src="https://img.shields.io/badge/LangChain-282A36?style=flat-square&logo=langchain" height="30"/> &nbsp; <img src="https://img.shields.io/badge/LangGraph-282A36?style=flat-square&logo=langchain" height="30"/> &nbsp; <img src="https://img.shields.io/badge/MCP-282A36?style=flat-square&logo=anthropic" height="30"/>
 
 <div align="center"><sub>◆ ◆ ◆</sub></div>
 
@@ -82,7 +82,7 @@
 >
 > Pairs VAPI, Retell AI, and ElevenLabs into phone systems that sound natural on a live call, without a script that breaks the moment someone goes off-topic.
 >
-> <img src="https://img.shields.io/badge/VAPI-282A36?style=flat-square&logoColor=BD93F9" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Retell_AI-282A36?style=flat-square&logoColor=BD93F9" height="30"/> &nbsp; <img src="https://img.shields.io/badge/ElevenLabs-282A36?style=flat-square&logo=elevenlabs&logoColor=BD93F9" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Twilio-282A36?style=flat-square&logo=twilio&logoColor=BD93F9" height="30"/>
+> <img src="https://img.shields.io/badge/VAPI-282A36?style=flat-square" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Retell_AI-282A36?style=flat-square" height="30"/> &nbsp; <img src="https://img.shields.io/badge/ElevenLabs-282A36?style=flat-square&logo=elevenlabs" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Twilio-282A36?style=flat-square&logo=twilio" height="30"/>
 
 <div align="center"><sub>◆ ◆ ◆</sub></div>
 
@@ -90,7 +90,7 @@
 >
 > Wires separate SaaS tools together at the API layer — a form submission becomes a CRM record, a payment becomes a Slack alert.
 >
-> <img src="https://img.shields.io/badge/REST_APIs-282A36?style=flat-square&logo=fastapi&logoColor=BD93F9" height="30"/> &nbsp; <img src="https://img.shields.io/badge/GraphQL-282A36?style=flat-square&logo=graphql&logoColor=BD93F9" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Webhooks-282A36?style=flat-square&logo=webhooks&logoColor=BD93F9" height="30"/> &nbsp; <img src="https://img.shields.io/badge/OAuth-282A36?style=flat-square&logo=auth0&logoColor=BD93F9" height="30"/>
+> <img src="https://img.shields.io/badge/REST_APIs-282A36?style=flat-square&logo=fastapi" height="30"/> &nbsp; <img src="https://img.shields.io/badge/GraphQL-282A36?style=flat-square&logo=graphql" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Webhooks-282A36?style=flat-square&logo=webhooks" height="30"/> &nbsp; <img src="https://img.shields.io/badge/OAuth-282A36?style=flat-square&logo=auth0" height="30"/>
 
 <br/><br/>
 
@@ -125,41 +125,41 @@ flowchart LR
 
 <sub><code>AI · LLM · AGENT FRAMEWORKS</code></sub>
 <br/><br/>
-<img src="https://img.shields.io/badge/OpenAI-282A36?style=for-the-badge&logo=openai&logoColor=BD93F9" height="34"/> &nbsp;
-<img src="https://img.shields.io/badge/Claude-282A36?style=for-the-badge&logo=anthropic&logoColor=BD93F9" height="34"/> &nbsp;
-<img src="https://img.shields.io/badge/Gemini-282A36?style=for-the-badge&logo=googlegemini&logoColor=BD93F9" height="34"/> &nbsp;
-<img src="https://img.shields.io/badge/LangChain-282A36?style=for-the-badge&logo=langchain&logoColor=BD93F9" height="34"/> &nbsp;
-<img src="https://img.shields.io/badge/Pinecone-282A36?style=for-the-badge&logo=pinecone&logoColor=BD93F9" height="34"/>
+<img src="https://img.shields.io/badge/OpenAI-282A36?style=for-the-badge&logo=openai" height="34"/> &nbsp;
+<img src="https://img.shields.io/badge/Claude-282A36?style=for-the-badge&logo=anthropic" height="34"/> &nbsp;
+<img src="https://img.shields.io/badge/Gemini-282A36?style=for-the-badge&logo=googlegemini" height="34"/> &nbsp;
+<img src="https://img.shields.io/badge/LangChain-282A36?style=for-the-badge&logo=langchain" height="34"/> &nbsp;
+<img src="https://img.shields.io/badge/Pinecone-282A36?style=for-the-badge&logo=pinecone" height="34"/>
 
 <br/><br/>
 
 <sub><code>AUTOMATION PLATFORMS</code></sub>
 <br/><br/>
-<img src="https://img.shields.io/badge/n8n-282A36?style=for-the-badge&logo=n8n&logoColor=BD93F9" height="34"/> &nbsp;
-<img src="https://img.shields.io/badge/Make.com-282A36?style=for-the-badge&logoColor=BD93F9" height="34"/> &nbsp;
-<img src="https://img.shields.io/badge/Zapier-282A36?style=for-the-badge&logo=zapier&logoColor=BD93F9" height="34"/>
+<img src="https://img.shields.io/badge/n8n-282A36?style=for-the-badge&logo=n8n" height="34"/> &nbsp;
+<img src="https://img.shields.io/badge/Make.com-282A36?style=for-the-badge" height="34"/> &nbsp;
+<img src="https://img.shields.io/badge/Zapier-282A36?style=for-the-badge&logo=zapier" height="34"/>
 
 <br/><br/>
 
 <sub><code>VOICE & TELEPHONY</code></sub>
 <br/><br/>
-<img src="https://img.shields.io/badge/VAPI-282A36?style=for-the-badge&logoColor=BD93F9" height="34"/> &nbsp;
-<img src="https://img.shields.io/badge/Retell_AI-282A36?style=for-the-badge&logoColor=BD93F9" height="34"/> &nbsp;
-<img src="https://img.shields.io/badge/ElevenLabs-282A36?style=for-the-badge&logo=elevenlabs&logoColor=BD93F9" height="34"/> &nbsp;
-<img src="https://img.shields.io/badge/Twilio-282A36?style=for-the-badge&logo=twilio&logoColor=BD93F9" height="34"/>
+<img src="https://img.shields.io/badge/VAPI-282A36?style=for-the-badge" height="34"/> &nbsp;
+<img src="https://img.shields.io/badge/Retell_AI-282A36?style=for-the-badge" height="34"/> &nbsp;
+<img src="https://img.shields.io/badge/ElevenLabs-282A36?style=for-the-badge&logo=elevenlabs" height="34"/> &nbsp;
+<img src="https://img.shields.io/badge/Twilio-282A36?style=for-the-badge&logo=twilio" height="34"/>
 
 <br/><br/>
 
 <sub><code>BUSINESS & INTEGRATION LAYER</code></sub>
 <br/><br/>
-<img src="https://img.shields.io/badge/HubSpot-282A36?style=for-the-badge&logo=hubspot&logoColor=BD93F9" height="34"/> &nbsp;
-<img src="https://img.shields.io/badge/Stripe-282A36?style=for-the-badge&logo=stripe&logoColor=BD93F9" height="34"/> &nbsp;
-<img src="https://img.shields.io/badge/Shopify-282A36?style=for-the-badge&logo=shopify&logoColor=BD93F9" height="34"/> &nbsp;
-<img src="https://img.shields.io/badge/Airtable-282A36?style=for-the-badge&logo=airtable&logoColor=BD93F9" height="34"/> &nbsp;
-<img src="https://img.shields.io/badge/Notion-282A36?style=for-the-badge&logo=notion&logoColor=BD93F9" height="34"/> &nbsp;
-<img src="https://img.shields.io/badge/Slack-282A36?style=for-the-badge&logo=slack&logoColor=BD93F9" height="34"/> &nbsp;
-<img src="https://img.shields.io/badge/WhatsApp-282A36?style=for-the-badge&logo=whatsapp&logoColor=BD93F9" height="34"/> &nbsp;
-<img src="https://img.shields.io/badge/Google_Workspace-282A36?style=for-the-badge&logo=google&logoColor=BD93F9" height="34"/>
+<img src="https://img.shields.io/badge/HubSpot-282A36?style=for-the-badge&logo=hubspot" height="34"/> &nbsp;
+<img src="https://img.shields.io/badge/Stripe-282A36?style=for-the-badge&logo=stripe" height="34"/> &nbsp;
+<img src="https://img.shields.io/badge/Shopify-282A36?style=for-the-badge&logo=shopify" height="34"/> &nbsp;
+<img src="https://img.shields.io/badge/Airtable-282A36?style=for-the-badge&logo=airtable" height="34"/> &nbsp;
+<img src="https://img.shields.io/badge/Notion-282A36?style=for-the-badge&logo=notion" height="34"/> &nbsp;
+<img src="https://img.shields.io/badge/Slack-282A36?style=for-the-badge&logo=slack" height="34"/> &nbsp;
+<img src="https://img.shields.io/badge/WhatsApp-282A36?style=for-the-badge&logo=whatsapp" height="34"/> &nbsp;
+<img src="https://img.shields.io/badge/Google_Workspace-282A36?style=for-the-badge&logo=google" height="34"/>
 
 <br/><br/>
 
@@ -189,7 +189,7 @@ flowchart LR
 >
 > A phone line that never goes to voicemail — picks up, has an actual conversation, checks calendar availability, and logs the outcome in the CRM.
 >
-> <img src="https://img.shields.io/badge/VAPI-282A36?style=flat-square&logoColor=BD93F9" height="26"/> &nbsp; <img src="https://img.shields.io/badge/Retell_AI-282A36?style=flat-square&logoColor=BD93F9" height="26"/> &nbsp; <img src="https://img.shields.io/badge/ElevenLabs-282A36?style=flat-square&logo=elevenlabs&logoColor=BD93F9" height="26"/>
+> <img src="https://img.shields.io/badge/VAPI-282A36?style=flat-square" height="26"/> &nbsp; <img src="https://img.shields.io/badge/Retell_AI-282A36?style=flat-square" height="26"/> &nbsp; <img src="https://img.shields.io/badge/ElevenLabs-282A36?style=flat-square&logo=elevenlabs" height="26"/>
 
 <div align="center"><sub>◆ ◆ ◆</sub></div>
 
@@ -197,7 +197,7 @@ flowchart LR
 >
 > Deployed on WhatsApp and web chat, these agents handle the first reply instantly and hand off to a human only when the conversation actually needs one.
 >
-> <img src="https://img.shields.io/badge/WhatsApp-282A36?style=flat-square&logo=whatsapp&logoColor=BD93F9" height="26"/> &nbsp; <img src="https://img.shields.io/badge/n8n-282A36?style=flat-square&logo=n8n&logoColor=BD93F9" height="26"/> &nbsp; <img src="https://img.shields.io/badge/OpenAI-282A36?style=flat-square&logo=openai&logoColor=BD93F9" height="26"/>
+> <img src="https://img.shields.io/badge/WhatsApp-282A36?style=flat-square&logo=whatsapp" height="26"/> &nbsp; <img src="https://img.shields.io/badge/n8n-282A36?style=flat-square&logo=n8n" height="26"/> &nbsp; <img src="https://img.shields.io/badge/OpenAI-282A36?style=flat-square&logo=openai" height="26"/>
 
 <div align="center"><sub>◆ ◆ ◆</sub></div>
 
@@ -205,7 +205,7 @@ flowchart LR
 >
 > Search-first, generate-second — the model only answers from what's actually in the knowledge base, with the source attached to every response.
 >
-> <img src="https://img.shields.io/badge/LangChain-282A36?style=flat-square&logo=langchain&logoColor=BD93F9" height="26"/> &nbsp; <img src="https://img.shields.io/badge/Pinecone-282A36?style=flat-square&logo=pinecone&logoColor=BD93F9" height="26"/> &nbsp; <img src="https://img.shields.io/badge/OpenAI-282A36?style=flat-square&logo=openai&logoColor=BD93F9" height="26"/>
+> <img src="https://img.shields.io/badge/LangChain-282A36?style=flat-square&logo=langchain" height="26"/> &nbsp; <img src="https://img.shields.io/badge/Pinecone-282A36?style=flat-square&logo=pinecone" height="26"/> &nbsp; <img src="https://img.shields.io/badge/OpenAI-282A36?style=flat-square&logo=openai" height="26"/>
 
 <div align="center"><sub>◆ ◆ ◆</sub></div>
 
@@ -213,7 +213,7 @@ flowchart LR
 >
 > Order confirmations, stock syncing, and support replies stop being someone's Tuesday-morning task and start happening the moment they're triggered.
 >
-> <img src="https://img.shields.io/badge/Shopify-282A36?style=flat-square&logo=shopify&logoColor=BD93F9" height="26"/> &nbsp; <img src="https://img.shields.io/badge/Make.com-282A36?style=flat-square&logoColor=BD93F9" height="26"/> &nbsp; <img src="https://img.shields.io/badge/n8n-282A36?style=flat-square&logo=n8n&logoColor=BD93F9" height="26"/>
+> <img src="https://img.shields.io/badge/Shopify-282A36?style=flat-square&logo=shopify" height="26"/> &nbsp; <img src="https://img.shields.io/badge/Make.com-282A36?style=flat-square" height="26"/> &nbsp; <img src="https://img.shields.io/badge/n8n-282A36?style=flat-square&logo=n8n" height="26"/>
 
 <div align="center"><sub>◆ ◆ ◆</sub></div>
 
@@ -221,7 +221,7 @@ flowchart LR
 >
 > Every inbound lead gets scored and tagged the second it arrives, so a sales rep's first conversation is with someone actually worth calling.
 >
-> <img src="https://img.shields.io/badge/n8n-282A36?style=flat-square&logo=n8n&logoColor=BD93F9" height="26"/> &nbsp; <img src="https://img.shields.io/badge/HubSpot-282A36?style=flat-square&logo=hubspot&logoColor=BD93F9" height="26"/> &nbsp; <img src="https://img.shields.io/badge/CRM_APIs-282A36?style=flat-square&logo=salesforce&logoColor=BD93F9" height="26"/>
+> <img src="https://img.shields.io/badge/n8n-282A36?style=flat-square&logo=n8n" height="26"/> &nbsp; <img src="https://img.shields.io/badge/HubSpot-282A36?style=flat-square&logo=hubspot" height="26"/> &nbsp; <img src="https://img.shields.io/badge/CRM_APIs-282A36?style=flat-square&logo=salesforce" height="26"/>
 
 <div align="center"><sub>◆ ◆ ◆</sub></div>
 
@@ -229,7 +229,7 @@ flowchart LR
 >
 > Reads every incoming email, sorts it by what it actually needs, and drafts a reply worth sending.
 >
-> <img src="https://img.shields.io/badge/Gmail-282A36?style=flat-square&logo=gmail&logoColor=BD93F9" height="26"/> &nbsp; <img src="https://img.shields.io/badge/OpenAI-282A36?style=flat-square&logo=openai&logoColor=BD93F9" height="26"/> &nbsp; <img src="https://img.shields.io/badge/n8n-282A36?style=flat-square&logo=n8n&logoColor=BD93F9" height="26"/>
+> <img src="https://img.shields.io/badge/Gmail-282A36?style=flat-square&logo=gmail" height="26"/> &nbsp; <img src="https://img.shields.io/badge/OpenAI-282A36?style=flat-square&logo=openai" height="26"/> &nbsp; <img src="https://img.shields.io/badge/n8n-282A36?style=flat-square&logo=n8n" height="26"/>
 
 <div align="center"><sub>◆ ◆ ◆</sub></div>
 
@@ -237,7 +237,7 @@ flowchart LR
 >
 > One update in Airtable ripples out to Sheets, Docs, and Slack on its own — the copy-paste work that quietly eats a whole afternoon, gone.
 >
-> <img src="https://img.shields.io/badge/Airtable-282A36?style=flat-square&logo=airtable&logoColor=BD93F9" height="26"/> &nbsp; <img src="https://img.shields.io/badge/Google_Workspace-282A36?style=flat-square&logo=google&logoColor=BD93F9" height="26"/> &nbsp; <img src="https://img.shields.io/badge/Zapier-282A36?style=flat-square&logo=zapier&logoColor=BD93F9" height="26"/>
+> <img src="https://img.shields.io/badge/Airtable-282A36?style=flat-square&logo=airtable" height="26"/> &nbsp; <img src="https://img.shields.io/badge/Google_Workspace-282A36?style=flat-square&logo=google" height="26"/> &nbsp; <img src="https://img.shields.io/badge/Zapier-282A36?style=flat-square&logo=zapier" height="26"/>
 
 <div align="center"><sub>◆ ◆ ◆</sub></div>
 
@@ -245,7 +245,7 @@ flowchart LR
 >
 > Several specialized agents working one job — one plans, one executes, one checks the work — coordinated through LangGraph and MCP.
 >
-> <img src="https://img.shields.io/badge/LangGraph-282A36?style=flat-square&logo=langchain&logoColor=BD93F9" height="26"/> &nbsp; <img src="https://img.shields.io/badge/MCP-282A36?style=flat-square&logo=anthropic&logoColor=BD93F9" height="26"/> &nbsp; <img src="https://img.shields.io/badge/n8n-282A36?style=flat-square&logo=n8n&logoColor=BD93F9" height="26"/>
+> <img src="https://img.shields.io/badge/LangGraph-282A36?style=flat-square&logo=langchain" height="26"/> &nbsp; <img src="https://img.shields.io/badge/MCP-282A36?style=flat-square&logo=anthropic" height="26"/> &nbsp; <img src="https://img.shields.io/badge/n8n-282A36?style=flat-square&logo=n8n" height="26"/>
 
 <br/>
 
@@ -259,11 +259,11 @@ flowchart LR
 
 <div align="center">
 
-<a href="https://github.com/ibrahimxvii?tab=followers"><img src="https://img.shields.io/github/followers/ibrahimxvii?label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=BD93F9&labelColor=1E1F29&color=282A36" height="32"/></a>
+<a href="https://github.com/ibrahimxvii?tab=followers"><img src="https://img.shields.io/github/followers/ibrahimxvii?label=FOLLOWERS&style=for-the-badge&logo=github&labelColor=1E1F29&color=282A36" height="32"/></a>
 &nbsp;
-<a href="https://github.com/ibrahimxvii?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fibrahimxvii&query=%24.public_repos&label=REPOSITORIES&style=for-the-badge&logo=git&logoColor=BD93F9&labelColor=1E1F29&color=282A36" height="32"/></a>
+<a href="https://github.com/ibrahimxvii?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fibrahimxvii&query=%24.public_repos&label=REPOSITORIES&style=for-the-badge&logo=git&labelColor=1E1F29&color=282A36" height="32"/></a>
 &nbsp;
-<a href="https://gist.github.com/ibrahimxvii"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fibrahimxvii&query=%24.public_gists&label=GISTS&style=for-the-badge&logo=github&logoColor=BD93F9&labelColor=1E1F29&color=282A36" height="32"/></a>
+<a href="https://gist.github.com/ibrahimxvii"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fibrahimxvii&query=%24.public_gists&label=GISTS&style=for-the-badge&logo=github&labelColor=1E1F29&color=282A36" height="32"/></a>
 
 <br/><br/>
 
@@ -319,7 +319,7 @@ flowchart TD
 
 **01 · Agent Orchestration**
 
-<img src="https://img.shields.io/badge/IN_PROGRESS-282A36?style=flat-square&logo=langchain&logoColor=BD93F9"/>
+<img src="https://img.shields.io/badge/IN_PROGRESS-282A36?style=flat-square&logo=langchain"/>
 
 Multi-agent workflows with LangGraph, including tool routing, state management, and coordinated execution.
 
@@ -328,7 +328,7 @@ Multi-agent workflows with LangGraph, including tool routing, state management, 
 
 **02 · Voice AI Systems**
 
-<img src="https://img.shields.io/badge/IN_PROGRESS-282A36?style=flat-square&logo=elevenlabs&logoColor=BD93F9"/>
+<img src="https://img.shields.io/badge/IN_PROGRESS-282A36?style=flat-square&logo=elevenlabs"/>
 
 Voice-first AI receptionists for service businesses, with call handling, qualification, and human handoff.
 
@@ -339,7 +339,7 @@ Voice-first AI receptionists for service businesses, with call handling, qualifi
 
 **03 · Retrieval Systems**
 
-<img src="https://img.shields.io/badge/IN_PROGRESS-282A36?style=flat-square&logo=pinecone&logoColor=BD93F9"/>
+<img src="https://img.shields.io/badge/IN_PROGRESS-282A36?style=flat-square&logo=pinecone"/>
 
 RAG architecture focused on retrieval quality, grounded responses, and scalable knowledge access.
 
@@ -348,7 +348,7 @@ RAG architecture focused on retrieval quality, grounded responses, and scalable 
 
 **04 · Agent Reliability**
 
-<img src="https://img.shields.io/badge/IN_PROGRESS-282A36?style=flat-square&logo=githubactions&logoColor=BD93F9"/>
+<img src="https://img.shields.io/badge/IN_PROGRESS-282A36?style=flat-square&logo=githubactions"/>
 
 Self-correcting workflows with evaluation, retries, validation, and failure-aware execution.
 
@@ -374,9 +374,9 @@ Self-correcting workflows with evaluation, retries, validation, and failure-awar
 
 <div align="center">
 
-<a href="mailto:ibrahimkhan153716@gmail.com"><img src="https://img.shields.io/badge/Email-ibrahimkhan153716@gmail.com-282A36?style=for-the-badge&logo=gmail&logoColor=BD93F9" /></a>
+<a href="mailto:ibrahimkhan153716@gmail.com"><img src="https://img.shields.io/badge/Email-ibrahimkhan153716@gmail.com-282A36?style=for-the-badge&logo=gmail" /></a>
 <br/><br/>
-<a href="https://www.linkedin.com/in/ibrahimxvii/"><img src="https://img.shields.io/badge/LinkedIn-ibrahimxvii-282A36?style=for-the-badge&logo=linkedin&logoColor=BD93F9" /></a>
+<a href="https://www.linkedin.com/in/ibrahimxvii/"><img src="https://img.shields.io/badge/LinkedIn-ibrahimxvii-282A36?style=for-the-badge&logo=linkedin" /></a>
 
 <br/><br/>
 
