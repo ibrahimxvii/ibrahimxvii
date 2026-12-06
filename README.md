@@ -66,7 +66,7 @@
 >
 > Turns repetitive operational tasks — data entry, follow-ups, status updates — into background processes built on n8n, Make.com, and Zapier.
 >
-> <img src="https://img.shields.io/badge/n8n-282A36?style=flat-square&logo=n8n" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Make.com-282A36?style=flat-square" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Zapier-282A36?style=flat-square&logo=zapier" height="30"/>
+> <img src="https://img.shields.io/badge/n8n-282A36?style=flat-square&logo=n8n" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Make-282A36?style=flat-square&logo=make" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Zapier-282A36?style=flat-square&logo=zapier" height="30"/>
 
 <div align="center"><sub>◆ ◆ ◆</sub></div>
 
@@ -82,7 +82,7 @@
 >
 > Pairs VAPI, Retell AI, and ElevenLabs into phone systems that sound natural on a live call, without a script that breaks the moment someone goes off-topic.
 >
-> <img src="https://dashboard.vapi.ai/tools/images/logo-vapi.svg" height="30" alt="Vapi official logo"/> &nbsp; <img src="https://img.shields.io/badge/Retell_AI-282A36?style=flat-square" height="30"/> &nbsp; <img src="https://img.shields.io/badge/ElevenLabs-282A36?style=flat-square&logo=elevenlabs" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Twilio-282A36?style=flat-square&logo=twilio" height="30"/>
+> <img src="https://dashboard.vapi.ai/tools/images/logo-vapi.svg" height="30" alt="Vapi official logo"/> &nbsp; <img src="https://cdn.prod.website-files.com/64ada0f2685b2d18caa5e699/6a25e2b0fb74c69c1782175a_Main%20Logo%20white.svg" height="30" alt="Retell AI official white logo"/> &nbsp; <img src="https://img.shields.io/badge/ElevenLabs-282A36?style=flat-square&logo=elevenlabs" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Twilio-282A36?style=flat-square&logo=twilio" height="30"/>
 
 <div align="center"><sub>◆ ◆ ◆</sub></div>
 
@@ -90,7 +90,7 @@
 >
 > Wires separate SaaS tools together at the API layer — a form submission becomes a CRM record, a payment becomes a Slack alert.
 >
-> <img src="https://img.shields.io/badge/REST_APIs-282A36?style=flat-square&logo=fastapi" height="30"/> &nbsp; <img src="https://img.shields.io/badge/GraphQL-282A36?style=flat-square&logo=graphql" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Webhooks-282A36?style=flat-square&logo=webhooks" height="30"/> &nbsp; <img src="https://img.shields.io/badge/OAuth-282A36?style=flat-square&logo=auth0" height="30"/>
+> <img src="https://img.shields.io/badge/REST_APIs-282A36?style=flat-square&logo=fastapi" height="30"/> &nbsp; <img src="https://img.shields.io/badge/GraphQL-282A36?style=flat-square&logo=graphql" height="30"/> &nbsp; <img src="https://img.shields.io/badge/Webhooks-282A36?style=flat-square" height="30"/> &nbsp; <img src="https://img.shields.io/badge/OAuth-282A36?style=flat-square" height="30"/>
 
 <br/><br/>
 
