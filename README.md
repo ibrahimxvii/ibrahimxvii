@@ -267,8 +267,8 @@ flowchart LR
 
 <br/><br/>
 
-<a href="https://gitshine.com/stats/ibrahimxvii"><img src="https://gitshine.com/card/ibrahimxvii?theme=dracula" height="190" alt="Muhammad Ibrahim GitHub contribution stats"/></a>
-<img src="https://streak-stats.demolab.com?user=ibrahimxvii&theme=dracula&hide_border=true&border_radius=12" height="190" alt="Muhammad Ibrahim GitHub contribution streak"/>
+<a href="https://gitshine.com/stats/ibrahimxvii"><img src="https://gitshine.com/card/ibrahimxvii?theme=dracula&v=202612110812" height="190" alt="Muhammad Ibrahim GitHub contribution stats"/></a>
+<img src="https://streak-stats.demolab.com?user=ibrahimxvii&theme=dracula&hide_border=true&border_radius=12&v=202612110812" height="190" alt="Muhammad Ibrahim GitHub contribution streak"/>
 
 <br/><br/>
 
